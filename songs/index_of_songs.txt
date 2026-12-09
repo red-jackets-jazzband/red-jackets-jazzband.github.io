@@ -155,6 +155,7 @@ Short Dressed Gal,short_dressed_gal.abc
 Shine,shine.abc
 Shine on me,shine_on_me.abc
 S'il Vous Plait,sil_vous_plait.abc
+Silent Night,silent_night.abc
 Sing On,sing_on.abc
 Sister Kate,sister_kate.abc
 Skokiaan,skokiaan.abc
