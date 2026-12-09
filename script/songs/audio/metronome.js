@@ -52,7 +52,7 @@ function createNoiseBuffer(audioCtx) {
   for (let i = 0; i < frameCount; i += 1) {
     // Audio noise synthesis, not a security context — sonarjs flags
     // Math.random() as a pseudo-random-number hotspot regardless of use.
-    // eslint-disable-next-line sonarjs/pseudo-random
+
     data[i] = Math.random() * 2 - 1;
   }
   return buffer;

@@ -33,7 +33,7 @@ function closeDialog() {
 }
 
 export function createSync(ctx) {
-  const tabId = Date.now().toString(36) + Math.random().toString(36).slice(2, 8); // eslint-disable-line sonarjs/pseudo-random -- a lease id, not a secret
+  const tabId = Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
   let engine = null;
   const flags = { busy: false, acting: false, leaseTimer: null };
   let uploadTimer = null;

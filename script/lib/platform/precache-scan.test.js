@@ -32,12 +32,12 @@ test("ignores a link tag with rel before href with no closing '>' left dangling"
 test("finds every <script src> in a page, classic and module alike", () => {
   const html = [
     '<script src="/script/abcjs_midi_6.7.0-min.js" type="text/javascript" defer></script>',
-    '<script src="/script/tonal.4.6.9-min.js" type="text/javascript" defer></script>',
+    '<script src="/script/tonal.6.19.1-min.js" type="text/javascript" defer></script>',
     '<script type="module" src="/script/songs-page.js"></script>',
   ].join("\n");
   assert.deepEqual(findScriptSrcs(html), [
     "/script/abcjs_midi_6.7.0-min.js",
-    "/script/tonal.4.6.9-min.js",
+    "/script/tonal.6.19.1-min.js",
     "/script/songs-page.js",
   ]);
 });
