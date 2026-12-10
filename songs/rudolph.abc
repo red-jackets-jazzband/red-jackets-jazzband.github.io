@@ -5,18 +5,18 @@ M:4/4
 L:1/8
 Q:"Freely, even 8ths"
 W:| 1 | Verse | freely |
-W:| 2 | Intro | 4-bar vamp, C to G7 |
+W:| 2 | Intro | 4-bar vamp, Bb to F7 |
 W:| 3 | Chorus Bridge Chorus 2x | swing |
-K:C
+K:Bb
 P:Verse
-AB ||"F"c A2 F "Em"B G2 E |"Dm"A F2 D "C"A G3 |"F"c A2 F "Em"B G2 E |
-"Dm"A F2 D "C"A G3 |"Am"E2 E2 E2 E2 | A6 AB |"D7"c2 c2 c B2 A |"G7"G8 ||
+GA ||"Eb"B G2 E "Dm"A F2 D |"Cm"G E2 C "Bb"G F3 |"Eb"B G2 E "Dm"A F2 D |
+"Cm"G E2 C "Bb"G F3 |"Gm"D2 D2 D2 D2 | G6 GA |"C7"B2 B2 B A2 G |"F7"F8 ||
 P:Chorus
-|:"^Med. Shuffle""C"G A2 G E2 c2 | A2 G6 | GAGA G2 c2 |"G7"B8 | F G2 F D2 B2 |
-"G7"A2 G6 |[1 GAGA G2 A2 |"C"E8 :|[2 GAGA G2 d2 |"C"c8 & x4 "C7"x4 ||
+|:"^Med. Shuffle""Bb"F G2 F D2 B2 | G2 F6 | FGFG F2 B2 |"F7"A8 | E F2 E C2 A2 |
+"F7"G2 F6 |[1 FGFG F2 G2 |"Bb"D8 :|[2 FGFG F2 c2 |"Bb"B8 & x4 "Bb7"x4 ||
 P:Bridge
-"F"A2 A2 c2 A2 |"Em"G2 EG- "A7"G4 |"Dm"F2 A2 "G7"G2 F2 |"C"E8 |
-"G"D2 E2 G2 A2 |"G#dim7"B2 B2 B4 |"Am"c2 c2 "D7"B2 A2 |"G7"G2 FD- D4 ||
+"Eb"G2 G2 B2 G2 |"Dm"F2 DF- "G7"F4 |"Cm"E2 G2 "F7"F2 E2 |"Bb"D8 |
+"F"C2 D2 F2 G2 |"Gbdim7"A2 A2 A4 |"Gm"B2 B2 "C7"A2 G2 |"F7"F2 EC- C4 ||
 P:Chorus
-"C"G A2 G E2 c2 | A2 G6 | GAGA G2 c2 |"G7"B8 | F G2 F D2 B2 |
-"G7"A2 G6 | G2 A2 G2 A2 | G4 d4 |"C"c8- | c4 z4 |]
+"Bb"F G2 F D2 B2 | G2 F6 | FGFG F2 B2 |"F7"A8 | E F2 E C2 A2 |
+"F7"G2 F6 | F2 G2 F2 G2 | F4 c4 |"Bb"B8- | B4 z4 |]

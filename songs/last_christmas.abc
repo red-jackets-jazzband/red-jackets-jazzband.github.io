@@ -7,13 +7,13 @@ W:| 1 | Intro | 2-bar bass lead-in; banjo; +bass |
 W:| 2 | Chorus | vocals |
 W:| 3 | Verse 2x | |
 W:| 4 | Chorus | end |
-K:B
+K:Ab
 P:Intro
-"B"c2 cc B2 BB |cccB- Bc B2 |"G#m"c2 cc B2 BB |cccB- Bc B2 |
-"C#m"d2 d(d c2) cc |dddc- cd c2 |"F#"B2 BB A2 AA |BBBA- AB A2 |:
+"Ab"B2 BB A2 AA |BBBA- AB A2 |"Fm"B2 BB A2 AA |BBBA- AB A2 |
+"Bbm"c2 c(c B2) BB |cccB- Bc B2 |"Eb"A2 AA G2 GG |AAAG- GA G2 |:
 P:Chorus
-"B"c3 c- c B2 F |ccdB- B2 GB |"G#m"cc d2 B3 G |ABAG- G2 z2 |
-"C#m"d3 c- c3 G |dedc- c2 z B |"F#"ABBA- A B2 A- |A F3 z4 :|
+"Ab"B3 B- B A2 E |BBcA- A2 FA |"Fm"BB c2 A3 F |GAGF- F2 z2 |
+"Bbm"c3 B- B3 F |cdcB- B2 z A |"Eb"GAAG- G A2 G- |G E3 z4 :|
 P:Verse
-"B"z2 c2 cB z B | f3 d- d/c/B- B2 |"G#m"z c cc cB z B |gg z d- d c2 B- |
-"C#m"B2 dG/B/- Bc z2 |dd dG/B/- Bc z2 |"F#"z B2 B A/A/A- AA |BAAG- GF z2 |]
+"Ab"z2 B2 BA z A | e3 c- c/B/A- A2 |"Fm"z B BB BA z A |ff z c- c B2 A- |
+"Bbm"A2 cF/A/- AB z2 |cc cF/A/- AB z2 |"Eb"z A2 A G/G/G- GG |AGGF- FE z2 |]

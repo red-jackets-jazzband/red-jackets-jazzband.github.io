@@ -5,10 +5,10 @@ M:4/4
 L:1/8
 W:| 1 | Verse Chorus | slow |
 W:| 2 | Verse Chorus | swing |
-K:A
+K:Bb
 P:Verse
-|:"A"E2 EE "A/C#"A3 E |"D"F2 DB,- "Bm7"B,2 FF |"E7"E2 G2 F2 D2 |"A"C6 z2 |
-"A"E2 c2 "A/C#"B2 A2 |"D"F2 DB,- "Bm7"B,2 z F |"A/E"E2 A2 "E7"(GA)BA- |"A"A6 z2 ||
+|:"Bb"F2 FF "Bb/D"B3 F |"Eb"G2 EC- "Cm7"C2 GG |"F7"F2 A2 G2 E2 |"Bb"D6 z2 |
+"Bb"F2 d2 "Bb/D"c2 B2 |"Eb"G2 EC- "Cm7"C2 z G |"Bb/F"F2 B2 "F7"(AB)cB- |"Bb"B6 z2 ||
 P:Chorus
-"A"c2 c2 "D"d3 d |"E7"B2 B2 "A"c3 A |"A/C#"A2 AA "D6"B2 "E7"AG- |"E7"G6 z "E9"F |
-"A"E2 c2 "A9"B2 A2 |"D"F2 DB,- "Bm7"B,2 z F |"A/E"E2 A2 "E7"(GA)BA- |[1 "A"A6 z E :|[2 "A"A8 |]
+"Bb"d2 d2 "Eb"e3 e |"F7"c2 c2 "Bb"d3 B |"Bb/D"B2 BB "Eb6"c2 "F7"BA- |"F7"A6 z "F9"G |
+"Bb"F2 d2 "Bb9"c2 B2 |"Eb"G2 EC- "Cm7"C2 z G |"Bb/F"F2 B2 "F7"(AB)cB- |[1 "Bb"B6 z F :|[2 "Bb"B8 |]

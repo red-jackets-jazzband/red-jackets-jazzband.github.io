@@ -4,20 +4,20 @@ C:Felix Bernard, Richard B. Smith (1934)
 M:4/4
 L:1/8
 Q:1/4=120
-K:C
+K:Eb
 P:Intro
-G2 ||"G"BB B2 "F"A2 A2 |"Em"GG G2 "Dm"F4 |"Am"EEEE "G7"DDDD |"C"C6 GG ||
+B2 ||"Bb"dd d2 "Ab"c2 c2 |"Gm"BB B2 "Fm"A4 |"Cm"GGGG "Bb7"FFFF |"Eb"E6 BB ||
 P:A
-"C"G6 GG |E2 G4 GG |"G7"G6 GG |F2 G4 G2 |
-"G"BB B2 "F"A2 A2 |"Em"GG G2 "Dm"F4 |"Am"EEEE "G7"DDDD |"C"C6 GG |
-"C"G6 GG |E2 G4 GG |"G7"G6 GG |F2 G4 G2 |
-"G"BB B2 "F"A2 A2 |"Em"GG G2 "Dm"F4 |"Am"EEEE "G7"DDDD |"C"C8 ||
+"Eb"B6 BB |G2 B4 BB |"Bb7"B6 BB |A2 B4 B2 |
+"Bb"dd d2 "Ab"c2 c2 |"Gm"BB B2 "Fm"A4 |"Cm"GGGG "Bb7"FFFF |"Eb"E6 BB |
+"Eb"B6 BB |G2 B4 BB |"Bb7"B6 BB |A2 B4 B2 |
+"Bb"dd d2 "Ab"c2 c2 |"Gm"BB B2 "Fm"A4 |"Cm"GGGG "Bb7"FFFF |"Eb"E8 ||
 P:B
-K:E
-"E"B,B,GG "A"CCAA |"E"G2 E6 |"E"B,B,GG "A"CCAA |"E"G8 |
 K:G
-"G"DDGB "C"EEcc |"G"B2 G4 A2 |"A7"BBDD "D7"AADD |"G"G6 "G7"GG ||
+"G"DDBB "C"EEcc |"G"B2 G6 |"G"DDBB "C"EEcc |"G"B8 |
+K:Bb
+"Bb"FFBd "Eb"GGee |"Bb"d2 B4 c2 |"C7"ddFF "F7"ccFF |"Bb"B6 "Bb7"BB ||
 P:A
-K:C
-"C"G6 GG |E2 G4 GG |"G7"G6 GG |F2 G4 G2 |
-"G"BB B2 "F"A2 A2 |"Em"GG G2 "Dm"F4 |"Am""^rit."EEEE "G7"DDDD |"C"C8 |]
+K:Eb
+"Eb"B6 BB |G2 B4 BB |"Bb7"B6 BB |A2 B4 B2 |
+"Bb"dd d2 "Ab"c2 c2 |"Gm"BB B2 "Fm"A4 |"Cm""^rit."GGGG "Bb7"FFFF |"Eb"E8 |]
