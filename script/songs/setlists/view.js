@@ -279,7 +279,7 @@ export function createSetlistView(ctx) {
         },
       },
     });
-    row.insertBefore(handle, row.firstChild);
+    row.prepend(handle);
 
     row.append(el("button", {
       type: "button",

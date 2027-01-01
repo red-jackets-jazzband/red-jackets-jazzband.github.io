@@ -118,9 +118,8 @@ function applyBarLines(cell, chordDiv, measure) {
   }
   if (measure.leftRepeat !== undefined) {
     cell.classList.add("chordCellLeftRepeat");
-    chordDiv.insertBefore(
+    chordDiv.prepend(
       el("span", { class: "chordLeftRepeatSign", text: ":" }),
-      chordDiv.firstChild,
     );
   }
 }

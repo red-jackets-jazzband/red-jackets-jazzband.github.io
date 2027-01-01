@@ -75,10 +75,10 @@ function measureTint(items, first, last) {
 
 function drawTint({ svg, x, y, width, height }, shade) {
   // First in the svg, so the notation draws over it.
-  svg.insertBefore(svgEl("rect", {
+  svg.prepend(svgEl("rect", {
     class: `rj-layer-key-band rj-layer-key--${shade}`,
     x, y, width, height, "pointer-events": "none",
-  }), svg.firstChild);
+  }));
 }
 
 // The stretch's name: the marked annotation drawn with its first note.

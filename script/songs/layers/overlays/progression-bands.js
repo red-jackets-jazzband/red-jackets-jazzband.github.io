@@ -155,8 +155,8 @@ function drawMarking(chords, label, shade, open, match) {
   if (label && url) linkLabel(placed ? [label, label.nextElementSibling] : [label], url);
   const { fill, edge } = barPath(bar, sides);
   // First in the svg, so the notation draws over them.
-  svg.insertBefore(pathEl(edge, shade, false), svg.firstChild);
-  svg.insertBefore(pathEl(fill, shade, true), svg.firstChild);
+  svg.prepend(pathEl(edge, shade, false));
+  svg.prepend(pathEl(fill, shade, true));
 }
 
 // A progression is shown on each printed line it runs over by its own chords
