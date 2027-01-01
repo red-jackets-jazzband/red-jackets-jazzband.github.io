@@ -167,7 +167,7 @@ Nu hebben we een van de setlists van de band zelf geopend. Open je een setlist, 
 - **Songbook**: elke song met akkoorden en volledige notatie.
 
 ## listen: Luister naar de hele set
-De `fa-youtube`-knop onder **Luisteren** opent alle songs van de setlist met een YouTube-link achter elkaar, zodat je de hele set kunt horen voor het optreden. Hij is hier grijs omdat geen enkele song van deze setlist een link heeft.
+De `fa-youtube`-knop onder **Luisteren** opent alle songs van de setlist met een YouTube-link achter elkaar, zodat je de hele set kunt horen voor het optreden.
 
 ## exports: Neem een setlist ergens anders mee naartoe
 Een eigen setlist kun je met de `fa-file-arrow-down`-knop als **.txt**-bestand exporteren en op een ander apparaat weer importeren. Het is de setlistversie van de Print-, mp3- en iReal Pro-exports die je al kent van een losse song.

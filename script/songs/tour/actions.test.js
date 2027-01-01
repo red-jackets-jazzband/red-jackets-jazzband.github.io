@@ -208,7 +208,7 @@ test("openDemoSong does nothing new when the demo is already the open song", asy
 
 test("openDemoSetlist opens the band setlist from the index, once", async () => {
   const { actions, calls, ctx, cleanup } = setup({
-    state: { setlistIndex: [{ file: DEMO_SETLIST_FILE, name: "Setlist 2026" }] },
+    state: { setlistIndex: [{ file: DEMO_SETLIST_FILE, name: "Setlist 2027" }] },
   });
   try {
     await actions.apply(["openDemoSetlist"]);

@@ -167,7 +167,7 @@ Nous venons d'ouvrir l'une des setlists du groupe. Quand vous ouvrez une setlist
 - **Recueil complet** : chaque morceau avec ses accords et sa partition complète.
 
 ## listen: Écouter tout le set
-Le bouton `fa-youtube` sous **Écouter** ouvre à la suite tous les morceaux de la setlist qui ont un lien YouTube, pour entendre tout le set avant le concert. Il est grisé ici, car aucun morceau de cette setlist n'a de lien.
+Le bouton `fa-youtube` sous **Écouter** ouvre à la suite tous les morceaux de la setlist qui ont un lien YouTube, pour entendre tout le set avant le concert.
 
 ## exports: Utiliser une setlist ailleurs
 Une setlist personnelle peut être exportée avec le bouton `fa-file-arrow-down` en fichier **.txt** et réimportée sur un autre appareil. C'est la version setlist des exports Print, MP3 et iReal Pro que vous avez vus pour un seul morceau.

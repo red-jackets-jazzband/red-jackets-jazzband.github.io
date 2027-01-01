@@ -167,7 +167,7 @@ Jetzt haben wir eine der Setlists der Band selbst geöffnet. Wenn du eine Setlis
 - **Songbook**: jeder Song mit Akkorden und vollständiger Notation.
 
 ## listen: Das ganze Set anhören
-Der Button `fa-youtube` unter **Anhören** öffnet alle Songs der Setlist mit YouTube-Link nacheinander, damit du das ganze Set vor dem Gig hören kannst. Hier ist er ausgegraut, weil keiner der Songs dieser Setlist einen Link hat.
+Der Button `fa-youtube` unter **Anhören** öffnet alle Songs der Setlist mit YouTube-Link nacheinander, damit du das ganze Set vor dem Gig hören kannst.
 
 ## exports: Eine Setlist woanders nutzen
 Eine eigene Setlist kannst du mit dem Button `fa-file-arrow-down` als **.txt**-Datei exportieren und auf einem anderen Gerät wieder importieren. Das ist die Setlist-Version der Print-, MP3- und iReal-Pro-Exporte, die du von einem einzelnen Song schon kennst.

@@ -264,7 +264,7 @@ interactive: true
 ## listen: Listen to the whole set
 setup: openDemoSetlist
 target: #listenYoutubeBtn
-The `fa-youtube` button under **Listen** opens every song in the setlist that has a YouTube link, one after the other, so you can hear the whole set before the gig. It's greyed out on this setlist because none of its songs have a link.
+The `fa-youtube` button under **Listen** opens every song in the setlist that has a YouTube link, one after the other, so you can hear the whole set before the gig.
 
 ## exports: Take a setlist elsewhere
 setup: createDemoSetlist, addDemoSong1, addDemoSong2

@@ -18,7 +18,7 @@ import {
 */
 
 export const DEMO_SONG_FILE = "bill_bailey.abc";
-export const DEMO_SETLIST_FILE = "setlist_2026.txt";
+export const DEMO_SETLIST_FILE = "setlist_2027.txt";
 // A plain, easy-to-read comping pattern (see COMPING_PATTERNS in lib/comping.js).
 export const COMPING_DEMO_PATTERN = "on_2_and_4";
 
