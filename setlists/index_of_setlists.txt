@@ -2,5 +2,7 @@ N.O.A.D.S. Songbook,noads_songbook.txt
 Setlist 2027,setlist_2027.txt
 Setlist 2026,setlist_2026.txt
 Volgende Repetitie,repetitie.txt
+Repetitie 2027-01-05,repetitie-2027-01-05.txt
+Repetitie 2027-01-12,repetitie-2027-01-12.txt
 Christmas,christmas.txt
 Sinterklaas,sinterklaas.txt
